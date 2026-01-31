@@ -1,0 +1,6 @@
+@MiniLibrary.API_HostAddress = http://localhost:5070
+
+GET {{MiniLibrary.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

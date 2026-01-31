@@ -1,0 +1,16 @@
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Application\bin\Debug\net9.0\MiniLibrary.Application.deps.json
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Application\bin\Debug\net9.0\MiniLibrary.Application.dll
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Application\bin\Debug\net9.0\MiniLibrary.Application.pdb
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Application\bin\Debug\net9.0\MiniLibrary.Domain.dll
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Application\bin\Debug\net9.0\MiniLibrary.Domain.pdb
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Application\obj\Debug\net9.0\MiniLibrary.Application.csproj.AssemblyReference.cache
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Application\obj\Debug\net9.0\MiniLibrary.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Application\obj\Debug\net9.0\MiniLibrary.Application.AssemblyInfoInputs.cache
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Application\obj\Debug\net9.0\MiniLibrary.Application.AssemblyInfo.cs
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Application\obj\Debug\net9.0\MiniLibrary.Application.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Application\obj\Debug\net9.0\MiniLibrary.Application.sourcelink.json
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Application\obj\Debug\net9.0\MiniLibr.59C1EE86.Up2Date
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Application\obj\Debug\net9.0\MiniLibrary.Application.dll
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Application\obj\Debug\net9.0\refint\MiniLibrary.Application.dll
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Application\obj\Debug\net9.0\MiniLibrary.Application.pdb
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Application\obj\Debug\net9.0\ref\MiniLibrary.Application.dll

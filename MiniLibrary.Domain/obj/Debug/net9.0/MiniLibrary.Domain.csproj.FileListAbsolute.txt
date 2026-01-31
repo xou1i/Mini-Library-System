@@ -1,0 +1,12 @@
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Domain\bin\Debug\net9.0\MiniLibrary.Domain.deps.json
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Domain\bin\Debug\net9.0\MiniLibrary.Domain.dll
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Domain\bin\Debug\net9.0\MiniLibrary.Domain.pdb
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Domain\obj\Debug\net9.0\MiniLibrary.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Domain\obj\Debug\net9.0\MiniLibrary.Domain.AssemblyInfoInputs.cache
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Domain\obj\Debug\net9.0\MiniLibrary.Domain.AssemblyInfo.cs
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Domain\obj\Debug\net9.0\MiniLibrary.Domain.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Domain\obj\Debug\net9.0\MiniLibrary.Domain.sourcelink.json
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Domain\obj\Debug\net9.0\MiniLibrary.Domain.dll
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Domain\obj\Debug\net9.0\refint\MiniLibrary.Domain.dll
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Domain\obj\Debug\net9.0\MiniLibrary.Domain.pdb
+C:\Users\VICTUS\Desktop\ITS-TASKS\6-Mini-Library-System\src\MiniLibrary.Domain\obj\Debug\net9.0\ref\MiniLibrary.Domain.dll
